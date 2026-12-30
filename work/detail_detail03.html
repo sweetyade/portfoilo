@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>의류 상세페이지 | 포트폴리오</title>
+  <meta name="description" content="웹디자인과 퍼블리싱 포트폴리오">
+  <link rel="icon" href="../images/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="detail-page">
+
+  <!-- 1. 헤더 -->
+  <header class="header">
+    <button class="header__toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <p class="header__logo"><a href="../index.html">포트폴리오</a></p>
+    <nav class="header__nav" id="menu" aria-label="주요 메뉴">
+      <ul class="header__menu">
+        <li class="is-active"><a href="../index.html#home">홈</a></li>
+        <li><a href="../index.html#work">대표작업</a></li>
+        <li><a href="../index.html#skill">스킬</a></li>
+        <li><a href="../index.html#list">전체작업</a></li>
+        <li><a href="../index.html#contact">문의</a></li>
+      </ul>
+    </nav>
+    <span class="header__dim" aria-hidden="true"></span>
+  </header>
+
+  <main class="detail">
+    <article class="detail__inner">
+
+      <!-- 제목 -->
+      <h1 class="detail__title">의류 상세페이지 #09</h1>
+      <ul class="detail__meta">
+        <li>pc</li>
+        <li>1p</li>
+      </ul>
+
+      <!-- 설명 -->
+      <div class="detail__intro">
+        <div class="detail__text">
+          <p>캐주얼 의류 제품 상세페이지입니다.</p>
+          <p class="detail__notice">PC화면에서 작업 페이지 확인하시길 추천드립니다.</p>
+          <ul class="detail__tags">
+            <li class="tag tag--line">re-touch</li>
+            <li class="tag tag--line">detail-page</li>
+            <li class="tag tag--line">design</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 작업 이미지: 가운데 정렬, 칸보다 크면 칸 너비에 맞춰 줄어듦. 여러 장이면 <img>를 이어서 추가 -->
+      <div class="detail__images">
+        <img src="./design/detail03.jpeg" alt="의류 상세 페이지"/>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">designed by mh</footer>
+
+  <!-- 마우스 포인터: 뒤따르는 원 + 점 -->
+  <div class="cursor" aria-hidden="true"><i class="cursor__ring"></i><i class="cursor__dot"></i></div>
+
+  <script src="../js/common.js"></script>
+
+</body>
+</html>

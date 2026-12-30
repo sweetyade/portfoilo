@@ -1,0 +1,67 @@
+/***************************************************************
+    02. animations
+***************************************************************/
+@keyframes a-ripple {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    width: 200%;
+    padding-bottom: 200%;
+    opacity: 0;
+  }
+}
+
+@keyframes faqimg {
+  0% {
+    transform: translateY(-0.5rem);
+  }
+  50% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-0.5rem);
+  }
+}
+
+@keyframes toastLaoding {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes prgbar {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: var(--prg-bar);
+  }
+}
+
+@keyframes prgbar2 {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: calc((100% / var(--total)) * var(--prg-bar));
+  }
+}
+
+@keyframes barlabel {
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+
+  100% {
+    width: var(--w);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>킥더허들 | 포트폴리오</title>
+  <meta name="description" content="웹디자인 & 퍼블리싱 포트폴리오">
+  <link rel="icon" href="../images/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="detail-page">
+
+  <!-- 1. 헤더 -->
+  <header class="header">
+    <button class="header__toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <p class="header__logo"><a href="../index.html">포트폴리오</a></p>
+    <nav class="header__nav" id="menu" aria-label="주요 메뉴">
+      <ul class="header__menu">
+        <li class="is-active"><a href="../index.html#home">홈</a></li>
+        <li><a href="../index.html#work">대표작업</a></li>
+        <li><a href="../index.html#skill">스킬</a></li>
+        <li><a href="../index.html#list">전체작업</a></li>
+        <li><a href="../index.html#contact">문의</a></li>
+      </ul>
+    </nav>
+    <span class="header__dim" aria-hidden="true"></span>
+  </header>
+
+  <main class="detail">
+    <article class="detail__inner">
+
+      <!-- 제목 -->
+      <h1 class="detail__title">킥더허들</h1>
+      <ul class="detail__meta">
+        <li>pc &amp; mobile</li>
+        <li>1p</li>
+      </ul>
+
+      <!-- 설명 -->
+      <div class="detail__intro">
+        <div class="detail__text">
+          <p>기존에 vue 파일로 작업되었던 페이지였으나, jsp파일로 변경하면서 전체 새로 작업하였습니다.<br>
+            디자인 자체가 반응형이 가능한 디지안이 아니고, 애초에 vue로 작업되었던 파일도 pc/mobile 두벌로 작업되어<br>
+            각각 한페이지씩 작업하였습니다.<br>
+            랜딩페이지 형식으로 한페이지이며 스크립트로 jquery 사용하였습니다.<br><br>
+
+
+            네이버에서 [킥터허들]로 검색하여 현재 적용중인 사이트를 확인하실 수 있습니다.<br>
+            <a class="under_txt" href="https://www.kthd.co.kr/" target="_blank">https://www.kthd.co.kr/</a>
+          </p>
+          <p class="detail__notice">PC화면에서 작업 페이지 확인하시길 추천드립니다.</p>
+          <ul class="detail__tags">
+            <li class="tag tag--line">publishing</li>
+            <li class="tag tag--line">jquery</li>
+            <li class="tag tag--line">chart.js</li>
+          </ul>
+        </div>
+        <!-- 작업 이미지: 긴 이미지를 넣으면 맨 위쪽이 보이고, 마우스 오버하면 아래로 내려감 -->
+        <div class="detail__preview"><img src="../images/bg09.png" alt="대시보드 화면 미리보기"></div>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">designed by mh</footer>
+
+  <!-- 마우스 포인터: 뒤따르는 원 + 점 -->
+  <div class="cursor" aria-hidden="true"><i class="cursor__ring"></i><i class="cursor__dot"></i></div>
+
+  <script src="../js/common.js"></script>
+
+</body>
+</html>

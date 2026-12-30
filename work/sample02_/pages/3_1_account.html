@@ -1,0 +1,2235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1" />
+  <!-- css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <title>3.account setting - 3-1. Account</title>
+</head>
+<body>
+  <div id="wrap">
+    <!-- header : sidebar-->
+    <header class="header" id="header" >
+      <div class="scroll">
+        <div class="header-top">
+          <h1 class="logo"><a href=""><img src="../assets/images/common/logo.svg" alt="Vuexy"><span>Vuexy</span></a></h1>
+          <button class="btn-icon" id="sidebarToggle"><i class="ic circle-dot"></i></button>
+        </div>
+
+        <nav class="nav" id="nav">
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic smart-home"></i>
+              <p class="name">Dashboards</p>
+            </div>
+            <div class="list-right">
+              <p class="chip s error">4</p>
+              <i class="ic chevron-right"></i>
+            </div>
+          </a>
+          <div class="nav-group">
+            <p class="nav-title">
+              <span class="tit-op">APPS & PAGES</span>
+              <span class="tit-cl"></span>
+            </p>
+            <div class="nav-list">
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item active">
+                  <div class="list-name">
+                    <i class="ic shopping-cart"></i>
+                    <p class="name">eCommerce</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic school"></i>
+                    <p class="name">Academy</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic truck"></i>
+                    <p class="name">Logistics</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link subOpen">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic user"></i>
+                    <p class="name">Users</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+
+                <div class="nav-sub">
+                  <div class="nav-link">
+                    <a href="javascript:void(0)" class="list-item">
+                      <div class="list-name">
+                        <i class="ic circle"></i>
+                        <p class="name">List</p>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="nav-link subOpen">
+                    <a href="javascript:void(0)" class="list-item">
+                      <div class="list-name">
+                        <i class="ic circle"></i>
+                        <p class="name">View</p>
+                      </div>
+                      <div class="list-right">
+                        <i class="ic chevron-right"></i>
+                      </div>
+                    </a>
+
+                    <div class="nav-sub">
+                      <div class="nav-link">
+                        <a href="javascript:void(0)" class="list-item">
+                          <div class="list-name">
+                            <i class="ic circle"></i>
+                            <p class="name">Overview</p>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="nav-link">
+                        <a href="javascript:void(0)" class="list-item">
+                          <div class="list-name">
+                            <i class="ic circle"></i>
+                            <p class="name">Security</p>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="nav-link">
+                        <a href="javascript:void(0)" class="list-item">
+                          <div class="list-name">
+                            <i class="ic circle"></i>
+                            <p class="name">Billing & Plans</p>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="nav-link">
+                        <a href="javascript:void(0)" class="list-item">
+                          <div class="list-name">
+                            <i class="ic circle"></i>
+                            <p class="name">Notifications</p>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="nav-link">
+                        <a href="javascript:void(0)" class="list-item">
+                          <div class="list-name">
+                            <i class="ic circle"></i>
+                            <p class="name">List</p>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic mail"></i>
+                    <p class="name">Email</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic message-circle-2"></i>
+                    <p class="name">Chat</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic calendar"></i>
+                    <p class="name">Calendar</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic copy"></i>
+                    <p class="name">Kanban</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic file-invoice"></i>
+                    <p class="name">Invoice</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic lock"></i>
+                    <p class="name">Roles & Permissions</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <p class="nav-title">
+              <span class="tit-op">PAGES</span>
+              <span class="tit-cl"></span>
+            </p>
+            <div class="nav-list">
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic file"></i>
+                    <p class="name">Pages</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic shield-lock"></i>
+                    <p class="name">Authentications</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic dots"></i>
+                    <p class="name">Wizard Examples</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic square"></i>
+                    <p class="name">Dialog Examples</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <p class="nav-title">
+              <span class="tit-op">USER INTERFACE</span>
+              <span class="tit-cl"></span>
+            </p>
+            <div class="nav-list">
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic typography"></i>
+                    <p class="name">Typography</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic brand-tabler"></i>
+                    <p class="name">Icons</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic id"></i>
+                    <p class="name">Cards</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic atom"></i>
+                    <p class="name">Components</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <p class="nav-title">
+              <span class="tit-op">FORMS & TABLES</span>
+              <span class="tit-cl"></span>
+            </p>
+            <div class="nav-list">
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic checkbox"></i>
+                    <p class="name">Form Elements</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic layout"></i>
+                    <p class="name">Form Layout</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic checkup-list"></i>
+                    <p class="name">Form Validation</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic git-merge"></i>
+                    <p class="name">Form Wizard</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic table"></i>
+                    <p class="name">Table</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic grid-line"></i>
+                    <p class="name">Mui DataGrid</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <p class="nav-title">
+              <span class="tit-op">CHARTS & MISC</span>
+              <span class="tit-cl"></span>
+            </p>
+            <div class="nav-list">
+              <div class="nav-link">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic chart-donut-2"></i>
+                    <p class="name">Charts</p>
+                  </div>
+                </a>
+              </div>
+              <div class="nav-link subOpen">
+                <a href="javascript:void(0)" class="list-item">
+                  <div class="list-name">
+                    <i class="ic box"></i>
+                    <p class="name">Others</p>
+                  </div>
+                  <div class="list-right">
+                    <i class="ic chevron-right"></i>
+                  </div>
+                </a>
+
+                <div class="nav-sub">
+                  <div class="nav-link">
+                    <a href="javascript:void(0)" class="list-item">
+                      <div class="list-name">
+                        <i class="ic circle"></i>
+                        <p class="name">Documentation</p>
+                      </div>
+                      <div class="list-right">
+                        <i class="ic external-link"></i>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="nav-link">
+                    <a href="javascript:void(0)" class="list-item">
+                      <div class="list-name">
+                        <i class="ic circle"></i>
+                        <p class="name">Support</p>
+                      </div>
+                      <div class="list-right">
+                        <i class="ic external-link"></i>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="nav-link subOpen">
+                    <a href="javascript:void(0)" class="list-item ">
+                      <div class="list-name">
+                        <i class="ic circle"></i>
+                        <p class="name">Menu Level 1</p>
+                      </div>
+                      <div class="list-right">
+                        <i class="ic chevron-right"></i>
+                      </div>
+                    </a>
+
+                    <div class="nav-sub subOpen">
+                      <div class="nav-link subOpen">
+                        <a href="javascript:void(0)" class="list-item ">
+                          <div class="list-name">
+                            <i class="ic circle"></i>
+                            <p class="name">Menu Level 2</p>
+                          </div>
+                          <div class="list-right">
+                            <i class="ic chevron-right"></i>
+                          </div>
+                        </a>
+
+                        <div class="nav-sub">
+                          <div class="nav-link">
+                            <a href="javascript:void(0)" class="list-item">
+                              <div class="list-name">
+                                <i class="ic circle"></i>
+                                <p class="name">Menu Level 3</p>
+                              </div>
+                              <div class="list-right">
+                                <i class="ic chevron-right"></i>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- main -->
+    <main class="main" id="main">
+      <div class="main-con">
+        <!-- \\\\ top search \\\\\ -->
+        <div class="main-top">
+          <div class="input-block">
+            <div class="input-inner">
+              <button class="btn btn-icon text"><i class="ic star-fill"></i></button>
+              <input type="text" class="input" id="topSearch" placeholder="Search ⌘K">
+            </div>
+          </div>
+
+          <div class="top-right">
+            <div class="icons">
+              <div class="top-lang">
+                <button type="button" class="btn-icon text langBtn"><i class="ic language"></i></button>
+                <div class="list langList">
+                  <a href="javascript:void(0)" class="list-item active">
+                    <div class="list-name">
+                      <p class="name">English</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <p class="name">French</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <p class="name">German</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <p class="name">Portuguese</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <p class="name">Arabic</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="top-theme">
+                <button type="button" class="btn-icon text themeBtn"><i class="ic sun"></i></button>
+                <div class="list themeList">
+                  <a href="javascript:void(0)" class="list-item active">
+                    <div class="list-name">
+                      <i class="ic sun"></i>
+                      <p class="name">Light</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <i class="ic moon-stars"></i>
+                      <p class="name">Dark</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <i class="ic device-desktop-analytics"></i>
+                      <p class="name">System</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="top-shortcuts">
+                <button type="button" class="btn-icon shortcutsBtn"><i class="ic layout-grid-add"></i></button>
+                <div class="shortcutsList">
+                  <div class="title">
+                    <p class="f-h6">Shortcuts</p>
+                    <button class="btn-icon"><i class="ic plus"></i></button>
+                  </div>
+                  <div class="shortcuts-list">
+                    <a href="javascript:void(0)" class="shortcuts-item">
+                      <p class="icon">
+                        <i class="ic calendar"></i>
+                      </p>
+                      <div class="txts">
+                        <p class="f-body1">Calendar</p>
+                        <p class="f-body2">Appointments</p>
+                      </div>
+                    </a>
+                    <a href="javascript:void(0)" class="shortcuts-item">
+                      <p class="icon">
+                        <i class="ic file-dollar"></i>
+                      </p>
+                      <div class="txts">
+                        <p class="f-body1">Invoice App</p>
+                        <p class="f-body2">Manage Accounts</p>
+                      </div>
+                    </a>
+                    <a href="javascript:void(0)" class="shortcuts-item">
+                      <p class="icon">
+                        <i class="ic user"></i>
+                      </p>
+                      <div class="txts">
+                        <p class="f-body1">Users</p>
+                        <p class="f-body2">Manage Users</p>
+                      </div>
+                    </a>
+                    <a href="javascript:void(0)" class="shortcuts-item">
+                      <p class="icon">
+                        <i class="ic users"></i>
+                      </p>
+                      <div class="txts">
+                        <p class="f-body1">Role Management</p>
+                        <p class="f-body2">Permissions</p>
+                      </div>
+                    </a>
+                    <a href="javascript:void(0)" class="shortcuts-item">
+                      <p class="icon">
+                        <i class="ic device-desktop-analytics"></i>
+                      </p>
+                      <div class="txts">
+                        <p class="f-body1">Dashboard</p>
+                        <p class="f-body2">User Dashboard</p>
+                      </div>
+                    </a>
+                    <a href="javascript:void(0)" class="shortcuts-item">
+                      <p class="icon">
+                        <i class="ic settings"></i>
+                      </p>
+                      <div class="txts">
+                        <p class="f-body1">Settings</p>
+                        <p class="f-body2">Account Settings</p>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="top-noti">
+                <button type="button" class="btn-icon notiBtn"><i class="ic bell"></i><div class="badge dot error"></div></button>
+                <div class="notiList">
+                  <div class="title">
+                    <p class="f-h6">Notifications</p>
+                    <div class="flexright">
+                      <div class="chip s label primary">8 New</div>
+                      <button class="btn-icon s"><i class="ic mail-opened"></i></button>
+                    </div>
+                  </div>
+                  <div class="noti-list">
+                    <div class="noti-item">
+                      <div class="avatar round">
+                        <div class="thumb avt4"></div>
+                      </div>
+                      <div class="noti-con">
+                        <div class="txts">
+                          <p class="tit">Congratulation Flora! 🎉</p>
+                          <p class="desc">Won the monthly best seller gold badge</p>
+                        </div>
+                        <div class="date">Today</div>
+                      </div>
+                      <div class="noti-state">
+                        <div class="badge dot primary"></div>
+                        <i class="ic x closeBtn"></i>
+                      </div>
+                    </div>
+                    <div class="noti-item">
+                      <div class="avatar round primary">
+                        <div class="thumb">VU</div>
+                      </div>
+                      <div class="noti-con">
+                        <div class="txts">
+                          <p class="tit">New user registered.</p>
+                          <p class="desc">Accepted your connection</p>
+                        </div>
+                        <div class="date">Yesterday</div>
+                      </div>
+                      <div class="noti-state"></div>
+                    </div>
+                    <div class="noti-item">
+                      <div class="avatar round">
+                        <div class="thumb avt5"></div>
+                      </div>
+                      <div class="noti-con">
+                        <div class="txts">
+                          <p class="tit">New message received 👋🏻</p>
+                          <p class="desc">You have new message from Natalie</p>
+                        </div>
+                        <div class="date">11 Aug</div>
+                      </div>
+                      <div class="noti-state">
+                        <div class="badge dot secondary"></div>
+                        <i class="ic x closeBtn"></i>
+                      </div>
+                    </div>
+                    <div class="noti-item">
+                      <div class="avatar round error">
+                        <div class="thumb"><div class="logo logo-paypal"></div></div>
+                      </div>
+                      <div class="noti-con">
+                        <div class="txts">
+                          <p class="tit">Paypal</p>
+                          <p class="desc">ACME Inc. made new order $1,154</p>
+                        </div>
+                        <div class="date">25 May</div>
+                      </div>
+                      <div class="noti-state">
+                        <div class="badge dot primary"></div>
+                        <i class="ic x closeBtn"></i>
+                      </div>
+                    </div>
+                    <div class="noti-item">
+                      <div class="avatar round">
+                        <div class="thumb avt3"></div>
+                      </div>
+                      <div class="noti-con">
+                        <div class="txts">
+                          <p class="tit">CApplication has been approved 🚀</p>
+                          <p class="desc">Your ABC project application has been approved.</p>
+                        </div>
+                        <div class="date">19 Mar</div>
+                      </div>
+                      <div class="noti-state">
+                        <div class="badge dot primary"></div>
+                        <i class="ic x closeBtn"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="btn-list">
+                    <button type="button" class="btn s w">View All Notifications</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="avatar round userBtn">
+              <div class="thumb avt1"></div>
+              <div class="badge dot success"></div>
+
+              <div class="userList">
+                <div class="list-group">
+                  <div class="list-item">
+                    <div class="avatar-card">
+                      <div class="avatar round">
+                        <div class="thumb avt1"></div>
+                      </div>
+                      <div class="avatar-data">
+                        <p class="avatar-name">John Doe</p>
+                        <p class="avatar-txt">Admin</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+
+                <div class="list-group">
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <i class="ic user"></i>
+                      <p class="name">My Profile</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <i class="ic settings"></i>
+                      <p class="name">Settings</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <i class="ic file-dollar"></i>
+                      <p class="name">Billing Plan</p>
+                    </div>
+                    <p class="chip s error">4</p>
+                  </a>
+                </div>
+
+                <div class="list-group">
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <i class="ic currency-dollar"></i>
+                      <p class="name">Pricing</p>
+                    </div>
+                  </a>
+                  <a href="javascript:void(0)" class="list-item">
+                    <div class="list-name">
+                      <i class="ic question-mark"></i>
+                      <p class="name">FAQ</p>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="btn-list">
+                  <button class="btn error fill">Logout <i class="ic logout-box-r-line"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- tabs -->
+        <div class="tabs fill mb_1_5">
+          <p class="tab-btn active" id="tab1"><i class="ic users"></i>Account</p>
+          <p class="tab-btn" id="tab2"><i class="ic lock"></i>Security</p>
+          <p class="tab-btn" id="tab3"><i class="ic bookmark"></i>Billing & Plans</p>
+          <p class="tab-btn" id="tab4"><i class="ic bell"></i>Notifications</p>
+          <p class="tab-btn" id="tab5"><i class="ic link"></i>Connections</p>
+        </div>
+
+        <!-- Account -->
+        <section class="account" id="tab1-con" style="display: none;">
+          <form action="">
+            <div class="account-main account-con">
+              <h3 class="" style="display: none;">Account</h3>
+            
+              <div class="account-avatar">
+                <div class="thumb"><img src="/assets/images/sub/avatar-1.png" alt=""></div>
+                <div class="avatar-upload">
+                  <div class="btn-list">
+                    <button class="btn">
+                      <div class="ripple js-ripple">
+                        <span class="ripple__circle"></span>
+                      </div>
+                      Upload New Photo</button>
+                    <button class="btn label secondary">Reset</button>
+                  </div>
+                  <p class="f-body1 text-secondary">Allowed JPG, GIF or PNG. Max size of 800K</p>
+                </div>
+              </div>
+
+              <div class="account-form">
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="John" id="firstName" required="">
+                    </div>
+                    <label for="firstName" class="label">First Name</label>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Doe" id="lastName" required="">
+                    </div>
+                    <label for="lastName" class="label">Last Name</label>
+                  </div>
+                </div>
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="email" class="input" placeholder="john.doe@example.com" id="email" required="">
+                    </div>
+                    <label for="email" class="label">Email</label>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Pixinvent" id="organisation" required="">
+                    </div>
+                    <label for="organisation" class="label">Organisation</label>
+                  </div>
+                </div>
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="2025550111" pattern="^[0-9]*$" id="phoneNumber" required="">
+                    </div>
+                    <label for="phoneNumber" class="label">Phone Number</label>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Address" id="address" required="">
+                    </div>
+                    <label for="address" class="label">Address</label>
+                  </div>
+                </div>
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="California" id="state" required="">
+                    </div>
+                    <label for="state" class="label">State</label>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="231465" id="zipCode" required="">
+                    </div>
+                    <label for="zipCode" class="label">Zip Code</label>
+                  </div>
+                </div>
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Select Country" list="countryList" id="country" required="">
+                      <datalist id="countryList">
+                        <option value="나라선택1"></option>
+                        <option value="나라선택2"></option>
+                      </datalist>
+                    </div>
+                    <label for="country" class="label">Country</label>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Select Country" list="languageList" id="language" required="">
+                      <datalist id="languageList">
+                        <option value="언어선택1"></option>
+                        <option value="언어선택2"></option>
+                      </datalist>
+                    </div>
+                    <label for="language" class="label">Language</label>
+                  </div>
+                </div>
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Select Timezone" list="timeZoneList" id="timeZone" required="">
+                      <datalist id="timeZoneList">
+                        <option value="타임존1"></option>
+                        <option value="타임존2"></option>
+                      </datalist>
+                    </div>
+                    <label for="timeZone" class="label">Time Zone</label>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Select Currency" data="currencyList" id="currency" required="">
+                      <datalist id="currencyList">
+                        <option value="통화선택1"></option>
+                        <option value="통화선택2"></option>
+                      </datalist>
+                    </div>
+                    <label for="currency" class="label">Currency</label>
+                  </div>
+                </div>
+                <div class="btn-list">
+                  <button class="btn">
+                    <div class="ripple js-ripple">
+                      <span class="ripple__circle"></span>
+                    </div>
+                    Save Changes</button>
+                  <button class="btn label secondary">Cancel</button>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <div class="account-con">
+            <h3 class="f-h5">Delete Account</h3>
+            <div class="alert warning label">
+              <div class="alert-data">
+                <p class="alert-title">Are you sure you want to delete your account?</p>
+                <p class="alert-con">
+                  Once you delete your account, there is no going back. Please be certain.
+                </p>
+              </div>
+            </div>
+            <div class="check-block">
+              <input type="checkbox" name="" id="deleteAccount" class="checkbox">
+              <label for="deleteAccount" class="label">
+                <p class="label-bg">
+                  <span class="label-border"></span>
+                  <span class="label-ck"></span>
+                </p>
+                <p class="label-txt">I confirm my account deactivation</p>
+              </label>
+            </div>
+            <button class="btn error" id="delBtn" disabled>
+              <div class="ripple js-ripple">
+                <span class="ripple__circle"></span>
+              </div>
+              deactivate account</button>
+          </div>
+        </section>
+
+        <!-- Security -->
+        <section class="account" id="tab2-con" style="display: none;">
+          <form action="">
+            <div class="account-con">
+              <h3 class="f-h5">Change Password</h3>
+
+              <div class="account-form">
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="password" class="input" value="············" id="currentPassword" required="">
+                      <i class="input-icon right ic eye"></i>
+                    </div>
+                    <label for="currentPassword" class="label">Current Password</label>
+                  </div>
+                  <div class="input-block"></div>
+                </div>
+                <div class="input-mix">
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="password" class="input" value="············" id="newPassword" required="">
+                      <i class="input-icon right ic eye"></i>
+                    </div>
+                    <label for="newPassword" class="label">New Password</label>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" value="············" id="confirmPassword" required="">
+                      <i class="input-icon right ic eye"></i>
+                    </div>
+                    <label for="confirmPassword" class="label">Confirm New Password</label>
+                  </div>
+                </div>
+                <div class="benefit-list">
+                  <li class="dot-none">Password Requirements: </li>
+                  <li>Minimum 8 characters long - the more, the better</li>
+                  <li>At least one lowercase character</li>
+                  <li>At least one number, symbol, or whitespace character</li>
+                </div>
+                <div class="btn-list">
+                  <button class="btn">
+                    <div class="ripple js-ripple">
+                      <span class="ripple__circle"></span>
+                    </div>
+                    Save Changes
+                  </button>
+                  <button class="btn label secondary">Reset</button>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <div class="account-con">
+            <h3 class="f-h5">Two-steps verification</h3>
+            <div class="list_1">
+              <p class="f-h5 text-secondary fw-medium">Two factor authentication is not enabled yet.</p>
+              <p class="f-body1 text-secondary">Two-factor authentication adds an additional layer of security to your account by requiring more than just a password to log in. Learn more.</p>
+            </div>
+            
+            <button class="btn">
+              <div class="ripple js-ripple">
+                <span class="ripple__circle"></span>
+              </div>
+              Enable two-factor authentication </button>
+          </div>
+
+          <form action="">
+            <div class="account-con account-api">
+              <h3 class="f-h5">Create an API key</h3>
+              <div class="account-form">
+                <div class="input-block">
+                  <div class="input-inner">
+                    <input type="text" class="input" placeholder="Choose Key Type" list="keyTypeList" id="keyType" required="">
+                    <datalist id="keyTypeList">
+                      <option value="타입1"></option>
+                      <option value="타입2"></option>
+                    </datalist>
+                  </div>
+                  <label for="keyType" class="label">Choose the Api key type you want to create</label>
+                </div>
+                <div class="input-block">
+                  <div class="input-inner">
+                    <input type="password" class="input" placeholder="Server key 1" id="serverKey" list="serverKeyList" required="">
+                    <datalist id="serverKeyList">
+                      <option value="옵션1"></option>
+                      <option value="옵션2"></option>
+                    </datalist>
+                  </div>
+                  <label for="serverKey" class="label">Name the API key</label>
+                </div>
+                <button class="btn">
+                  <div class="ripple js-ripple">
+                    <span class="ripple__circle"></span>
+                  </div>
+                  Create key</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="account-con account-key-list">
+            <h3 class="f-h5">
+              <span>API Key List & Access</span>
+              <span class="subtxt">An API key is a simple encrypted string that identifies an application without any principal. They are useful for accessing public data anonymously, and are used to associate API requests with your project for quota and billing.</span>
+            </h3>
+
+            <ul class="key-list">
+              <li>
+                <p class="name"><span>Server Key 1</span><span class="chip s label primary">Full Access</span></p>
+                <p class="hashcode">
+                  <span>23eaf7f0-f4f7-495e-8b86-fad3261282ac</span>
+                  <i class="ic copy"></i>
+                </p>
+                <p class="date">Created on 28 Apr 2021, 18:20 GTM+4:10</p>
+              </li>
+              <li>
+                <p class="name"><span>Server Key 2</span><span class="chip s label primary">Read Only</span></p>
+                <p class="hashcode">
+                  <span>bb98e571-a2e2-4de8-90a9-2e231b5e99</span>
+                  <i class="ic copy"></i>
+                </p>
+                <p class="date">Created on 12 Feb 2021, 10:30 GTM+2:30</p>
+              </li>
+              <li>
+                <p class="name"><span>Server Key 3</span><span class="chip s label primary">Full Access</span></p>
+                <p class="hashcode">
+                  <span>2e915e59-3105-47f2-8838-6e46bf83b711</span>
+                  <i class="ic copy"></i>
+                </p>
+                <p class="date">Created on 28 Dec 2020, 12:21 GTM+4:10</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="widget recent-devices">
+            <div class="widget-board-title">
+              <h3 class="tit">Recent Devices</h3>
+            </div>
+
+            <div class="widget-grid">
+              <div class="grid-header">
+                <p class="header-th">BROWSER</p>
+                <p class="header-th">DEVICE</p>
+                <p class="header-th">LOCATION</p>
+                <p class="header-th">RECENT ACTIVITY</p>
+              </div>
+
+              <div class="grid-body">
+                <div class="body-tr">
+                  <div class="body-td">
+                    <p class="browser-name primary">
+                      <i class="ic brand-windows"></i>
+                      <span>Chrome on Windows</span>
+                    </p>
+                  </div>
+                  <div class="body-td">Dell XPS 15	</div>
+                  <div class="body-td">New York, NY</div>
+                  <div class="body-td">28 Apr 2022, 18:20</div>
+                </div>
+                <div class="body-tr">
+                  <div class="body-td">
+                    <p class="browser-name success">
+                      <i class="ic brand-android"></i>
+                      <span>Chrome on Android</span>
+                    </p>
+                  </div>
+                  <div class="body-td">Google Pixel 3a	</div>
+                  <div class="body-td">Los Angeles, CA</div>
+                  <div class="body-td">20 Apr 2022, 10:20</div>
+                </div>
+                <div class="body-tr">
+                  <div class="body-td">
+                    <p class="browser-name error">
+                      <i class="ic device-mobile"></i>
+                      <span>Chrome on iPhone</span>
+                    </p>
+                  </div>
+                  <div class="body-td">iPhone 12x</div>
+                  <div class="body-td">San Francisco, CA</div>
+                  <div class="body-td">16 Apr 2022, 04:20</div>
+                </div>
+                <div class="body-tr">
+                  <div class="body-td">
+                    <p class="browser-name secondary">
+                      <i class="ic brand-apple"></i>
+                      <span>Chrome on MacOS</span>
+                    </p>
+                  </div>
+                  <div class="body-td">Apple iMac</div>
+                  <div class="body-td">New York, NY</div>
+                  <div class="body-td">28 Apr 2022, 18:20</div>
+                </div>
+                <div class="body-tr">
+                  <div class="body-td">
+                    <p class="browser-name warning">
+                      <i class="ic brand-apple"></i>
+                      <span>Chrome on MacOS</span>
+                    </p>
+                  </div>
+                  <div class="body-td">Macbook Pro</div>
+                  <div class="body-td">Los Angeles, CA</div>
+                  <div class="body-td">20 Apr 2022, 10:20</div>
+                </div>
+                <div class="body-tr">
+                  <div class="body-td">
+                    <p class="browser-name success">
+                      <i class="ic brand-apple"></i>
+                      <span>Chrome on Android</span>
+                    </p>
+                  </div>
+                  <div class="body-td">Oneplus 9 Pro</div>
+                  <div class="body-td">San Francisco, CA	</div>
+                  <div class="body-td">16 Apr 2022, 04:20</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Billing & Plans -->
+        <section class="account" id="tab3-con" style="display: none;">
+          <div class="account-con">
+            <h3 class="f-h5">Current Plan</h3>
+            <div class="current-plan">
+              <div class="list_1_5">
+                <div class="list_0_25">
+                  <p class="f-body1">Your Current Plan is Basic</p>
+                  <p class="f-body1 text-secondary">A simple start for everyone</p>
+                </div>
+                <div class="list_0_25">
+                  <p class="f-body1">Active until Dec 09, 2021</p>
+                  <p class="f-body1 text-secondary">We will send you a notification upon Subscription expiration</p>
+                </div>
+                <div class="list_0_25">
+                  <p class="f-body1 flex" style="gap: 6px;"><span>$199 Per Month</span><span class="chip s label primary">Popular</span></p>
+                  <p class="f-body1 text-secondary">Standard plan for small to medium businesses</p>
+                </div>
+              </div>
+
+              <div class="list_1_5">
+                <div class="alert warning label">
+                  <div class="alert-icon"><i class="ic"></i></div>
+                  <div class="alert-data">
+                    <p class="alert-title">We need your attention!</p>
+                    <p class="alert-con">Your plan requires updates</p>
+                  </div>
+                </div>
+                <div class="progress-block">
+                  <div class="lable">
+                    <p>Days</p>
+                    <p>12 of 30 Days</p>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar"><span style="--barW: 50%"></span></div>
+                  </div>
+                  <p class="desc">18 days remaining until your plan requires update</p>
+                </div>
+              </div>
+            </div>
+            <div class="btn-list">
+              <button class="btn">
+                <div class="ripple js-ripple">
+                  <span class="ripple__circle"></span>
+                </div>
+                Upgrade Plan</button>
+              <button class="btn label error">
+                <div class="ripple js-ripple">
+                  <span class="ripple__circle"></span>
+                </div>Cancel Subscription</button>
+            </div>
+          </div>
+
+          <div class="account-con">
+            <h3 class="f-h5">Payment Methods</h3>
+            <form action="">
+              <div class="payment-methods">
+                <div class="form-list">
+                  <div class="input-mix">
+                    <div class="check-block">
+                      <input type="radio" name="payCk" id="payCard" class="radio" checked>
+                      <label for="payCard" class="label">
+                        <p class="label-bg">
+                          <span class="label-border"></span>
+                          <span class="label-ck"></span>
+                        </p>
+                        <p class="label-txt">Credit/Debit/ATM Card</p>
+                      </label>
+                    </div>
+                    <div class="check-block">
+                      <input type="radio" name="payCk" id="payPaypal" class="radio">
+                      <label for="payPaypal" class="label">
+                        <p class="label-bg">
+                          <span class="label-border"></span>
+                          <span class="label-ck"></span>
+                        </p>
+                        <p class="label-txt">Paypal account</p>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" id="cardNum" placeholder="1356 3215 6548 7898" pattern="^[0-9]*$" required>
+                    </div>
+                    <label for="cardNum" class="label">Card Number</label>
+                  </div>
+                  <div class="input-mix">
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" id="cardName" placeholder="John Doe" required>
+                      </div>
+                      <label for="cardName" class="label">Name</label>
+                    </div>
+                    <div class="input-block" style="--maxW: 120px">
+                      <div class="input-inner">
+                        <input type="text" class="input" id="cardExp" placeholder="MM/YY" pattern="^[0-9]*$" required>
+                      </div>
+                      <label for="cardExp" class="label">Expiry Date</label>
+                    </div>
+                    <div class="input-block" style="--maxW: 120px">
+                      <div class="input-inner">
+                        <input type="text" class="input" id="cardCvv" placeholder="654" pattern="^[0-9]*$" required>
+                      </div>
+                      <label for="cardCvv" class="label">CVV Code</label>
+                    </div>
+                  </div>
+                  <div class="switch-block">
+                    <input type="checkbox" name="" id="swt1" class="switch">
+                    <label for="swt1" class="label">
+                      <p class="switch-body">
+                        <span class="switch-toggle"></span>
+                      </p>
+                      <span class="label-txt">Save card for future billing?</span>
+                    </label>
+                  </div>
+                  <div class="btn-list">
+                    <button class="btn">
+                      <div class="ripple js-ripple">
+                        <span class="ripple__circle"></span>
+                      </div>
+                      Save Changes</button>
+                    <button class="btn label secondary">Cancel</button>
+                  </div>
+                </div>
+                
+                <div class="mycars-list">
+                  <p class="f-body1 mb_1_5">My Cards</p>
+                  <div class="list_1_5">
+                    <div class="card-item">
+                      <div class="item-left">
+                        <div class="icon"><i class="ic master"></i></div>
+                        <div class="name">
+                          <p class="">Tom McBride</p>
+                          <p class="chip s label primary">Primary</p>
+                        </div>
+                        <p class="num">
+                          <span>****</span>
+                          <span>****</span>
+                          <span>****</span>
+                          <span>9865</span>
+                        </p>
+                      </div>
+                      <div class="item-right">
+                        <div class="btn-list">
+                          <button class="btn label s primary">Edit</button>
+                          <button class="btn label s error">Delete</button>
+                        </div>
+                        <p class="exp">Card expires at 12/24</p>
+                      </div>
+                    </div>
+                    <div class="card-item">
+                      <div class="item-left">
+                        <div class="icon"><i class="ic visa"></i></div>
+                        <div class="name">
+                          <p class="">Mildred Wagner</p>
+                        </div>
+                        <p class="num">
+                          <span>****</span>
+                          <span>****</span>
+                          <span>****</span>
+                          <span>5678</span>
+                        </p>
+                      </div>
+                      <div class="item-right">
+                        <div class="btn-list">
+                          <button class="btn label s primary">Edit</button>
+                          <button class="btn label s error">Delete</button>
+                        </div>
+                        <p class="exp">Card expires at 02/24</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="account-con">
+            <h3 class="f-h5">Billing Address</h3>
+            <form action="">
+              <div class="billing-address">
+                <div class="form-list">
+                  <div class="input-mix">
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" placeholder="Pixinvent" id="bilName" required>
+                      </div>
+                      <label for="bilName" class="label">Comapny Name</label>
+                    </div>
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="email" class="input" placeholder="john.doe@example.com" id="bilMail" required>
+                      </div>
+                      <label for="bilMail" class="label">Billing Email</label>
+                    </div>
+                  </div>
+                  <div class="input-mix">
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" placeholder="Enter Tax ID" id="bilId" required>
+                      </div>
+                      <label for="bilId" class="label">Tax ID</label>
+                    </div>
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" placeholder="Enter VAT Number" id="bilVat" required>
+                      </div>
+                      <label for="bilVat" class="label">VAT Number</label>
+                    </div>
+                  </div>
+                  <div class="input-mix">
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" placeholder="US (+1)" id="bilMobile" list="mobileList" required>
+                        <datalist id="mobileList">
+                          <option value="US (+1) "></option>
+                          <option value="KO (+82) "></option>
+                        </datalist>
+                      </div>
+                      <label for="bilMobile" class="label">Mobile</label>
+                    </div>
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" placeholder="USA" id="bilCountry" list="contryList" required>
+                        <datalist id="contryList">
+                          <option value="USA"></option>
+                          <option value="KOREA"></option>
+                        </datalist>
+                      </div>
+                      <label for="bilCountry" class="label">Country</label>
+                    </div>
+                  </div>
+                  <div class="input-block">
+                    <div class="input-inner">
+                      <input type="text" class="input" placeholder="Billing Address" id="bilAddr" required>
+                    </div>
+                    <label for="bilAddr" class="label">Billing Address</label>
+                  </div>
+                  <div class="input-mix">
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" placeholder="California" id="bilState" required>
+                      </div>
+                      <label for="bilState" class="label">State</label>
+                    </div>
+                    <div class="input-block">
+                      <div class="input-inner">
+                        <input type="text" class="input" placeholder="231465" id="bilZip" pattern="^[0-9]*$" required>
+                      </div>
+                      <label for="bilZip" class="label">Zip Code</label>
+                    </div>
+                  </div>
+                  <div class="btn-list">
+                    <button class="btn">
+                      <div class="ripple js-ripple">
+                        <span class="ripple__circle"></span>
+                      </div>
+                      Save Changes</button>
+                    <button class="btn label secondary">Discard</button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="widget billing-history">
+            <div class="widget-board-title">
+              <h3 class="tit">Billing History</h3>
+            </div>
+            
+            <div class="widget-board-title">
+              <div class="input-mix input-left">
+                <div class="input-block">
+                  <p class="f-body1 text-secondary">show</p>
+                  <div class="input-inner">
+                    <input type="text" class="input" list="listNo" placeholder="6" autocomplete="off" name="">
+                      <datalist id="listNo">
+                      <option value="5"></option>
+                      <option value="10"></option>
+                      <option value="20"></option>
+                    </datalist>
+                  </div>
+                </div>
+                <button class="btn">
+                  <div class="ripple js-ripple">
+                    <span class="ripple__circle"></span>
+                  </div>
+                  <i class="ic plus"></i>Create Invoice</button>
+              </div>
+
+              <div class="input-mix input-right">
+                <div class="input-block" style="--maxW: 250px">
+                  <input type="text" class="input" placeholder="Search Project">
+                </div>
+                <div class="input-block" style="--maxW: 160px">
+                  <div class="input-inner">
+                    <input type="text" class="input" list="selectStatus" placeholder="Select Status" autocomplete="off" name="">
+                    <datalist id="selectStatus">
+                      <option value="option1"></option>
+                      <option value="option2"></option>
+                    </datalist>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="widget-board">
+              <table>
+                <colgroup>
+                  <col width="48px">
+                  <col width="131px">
+                  <col width="131px">
+                  <col width="295px">
+                  <col width="131px">
+                  <col width="131px">
+                  <col width="131px">
+                  <col width="131px">
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="checkAll" class="checkbox">
+                        <label for="checkAll" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </th>
+                    <th>#</th>
+                    <th>Status</th>
+                    <th>Client</th>
+                    <th>Total</th>
+                    <th>Issued Date</th>
+                    <th>Balance</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl1" class="checkbox">
+                        <label for="pl1" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4910</a></td>
+                    <td>
+                      <div class="avatar s round success">
+                        <div class="thumb"><i class="ic check"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt1 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Jordan Stevenson</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$3428</td>
+                    <td>22 Oct 2019</td>
+                    <td>
+                      <span class="chip label success s">Paid</span>
+                    </td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl2" class="checkbox">
+                        <label for="pl2" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#2909</a></td>
+                    <td>
+                      <div class="avatar s round success">
+                        <div class="thumb"><i class="ic check"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt2 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Richard Payne</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$2872</td>
+                    <td>18 Oct 2019</td>
+                    <td>$883</td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl3" class="checkbox">
+                        <label for="pl3" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4908</a></td>
+                    <td>
+                      <div class="avatar s round info">
+                        <div class="thumb"><i class="ic arrow-down"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt2 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Jennifer Summers</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$4077</td>
+                    <td>01 Feb 2020</td>
+                    <td>
+                      <span class="chip label success s">Paid</span>
+                    </td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl4" class="checkbox">
+                        <label for="pl4" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4907</a></td>
+                    <td>
+                      <div class="avatar s round secondary">
+                        <div class="thumb"><i class="ic mail"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt4 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Mr. Justin Richardson</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$2060</td>
+                    <td>08 Dec 2019</td>
+                    <td>$361</td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl5" class="checkbox">
+                        <label for="pl5" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4906</a></td>
+                    <td>
+                      <div class="avatar s round warning">
+                        <div class="thumb"><i class="ic chart-pie-2"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt5 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Nicholas Tanner</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$3128</td>
+                    <td>10 Sep 2019</td>
+                    <td>
+                      <span class="chip label success s">Paid</span>
+                    </td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl6" class="checkbox">
+                        <label for="pl6" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4905</a></td>
+                    <td>
+                      <div class="avatar s round secondary">
+                        <div class="thumb"><i class="ic mail"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt6 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Crystal Mays</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$2032</td>
+                    <td>30 Nov 2019</td>
+                    <td>
+                      <span class="chip label success s">Paid</span>
+                    </td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl7" class="checkbox">
+                        <label for="pl7" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4904</a></td>
+                    <td>
+                      <div class="avatar s round success">
+                        <div class="thumb"><i class="ic check"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt7 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Mary Garcia</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$2230</td>
+                    <td>19 Nov 2019</td>
+                    <td>-$253</td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl8" class="checkbox">
+                        <label for="pl8" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4903</a></td>
+                    <td>
+                      <div class="avatar s round info">
+                        <div class="thumb"><i class="ic arrow-down"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt8 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Megan Roberts</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$5612</td>
+                    <td>12 Apr 2019</td>
+                    <td>
+                      <span class="chip label success s">Paid</span>
+                    </td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="check-block">
+                        <input type="checkbox" name="" id="pl9" class="checkbox">
+                        <label for="pl9" class="label check-label">
+                          <p class="label-bg">
+                            <span class="label-border"></span>
+                            <span class="label-ck"></span>
+                          </p>
+                        </label>
+                      </div>
+                    </td>
+                    <td><a href="javascript:void(0)" class="f-body1 primary-main">#4902</a></td>
+                    <td>
+                      <div class="avatar s round primary">
+                        <div class="thumb"><i class="ic folder"></i></div>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="widget-icon-tit">
+                        <p class="icon avt9 rounded"></p>
+                        <div class="txts">
+                          <p class="tit">Joseph Oliver</p>
+                          <p class="desc">Layne_Kuvalis@gmail.com</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td>$5293</td>
+                    <td>01 Aug 2019</td>
+                    <td>
+                      <span class="chip label success s">Paid</span>
+                    </td>
+                    <td>
+                      <div class="flex">
+                        <button class="btn-icon text"><i class="ic trash"></i></button>
+                        <button class="btn-icon text"><i class="ic eye"></i></button>
+                        <button class="btn-icon text"><i class="ic dots-vertical"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="board-pagenation">
+                <p class="txt">Showing 1 to 50 of 50 entries</p>
+
+                <div class="pagenation primary">
+                  <p class="page-btn page-first"><i class="ic chevrons-left"></i></p>
+                  <p class="page-btn page-prev"><i class="ic chevron-left"></i></p>
+                  <p class="page-btn">1</p>
+                  <p class="page-btn">2</p>
+                  <p class="page-btn active">3</p>
+                  <p class="page-btn">4</p>
+                  <p class="page-btn">5</p>
+                  <p class="page-btn">6</p>
+                  <p class="page-btn page-next"><i class="ic chevron-right"></i></p>
+                  <p class="page-btn page-last"><i class="ic chevrons-right"></i></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Notifications -->
+        <section class="account" id="tab4-con">
+          <div class="widget">
+            <h3 class="widget-title">
+              <p class="f-h5">Recent Devices</p>
+              <p class="f-body1 text-secondary">We need permission from your browser to show notifications. <span class="primary-main">Request Permission</span></p>
+            </h3>
+
+            <div class="recent-divices"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- \\\\ footer copy \\\\ -->
+      <div class="main-bottom">
+        <p class="copyright">© 2024, Made with ❤️ <span>by PIXINVENT</span></p>
+        <div class="lnb">
+          <a href="javascript:void(0)">License</a>
+          <a href="javascript:void(0)">More Themes</a>
+          <a href="javascript:void(0)">Documentation</a>
+          <a href="javascript:void(0)">Support</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- 검색창 1-->
+  <div class="modal pop-search" style="--maxW: 600px">
+    <div class="modal-con">
+      <div class="pop-search-header">
+        <div class="input-block">
+          <div class="input-inner">
+            <i class="input-icon left ic search"></i>
+            <input type="text" class="input" required="" />
+          </div>
+        </div>
+        <p class="f-body1">[esc]</p>
+        <p class="btn-icon popClose"><i class="ic x"></i></p>
+      </div>
+      <div class="pop-search-con">
+        <div class="list">
+          <p class="list-title">Popular SEarch</p>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic chart-bar"></i>
+              <p class="name">Analytics</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic chart-donut-3"></i>
+              <p class="name">CRM</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic shopping-cart"></i>
+              <p class="name">eCommerce</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic truck"></i>
+              <p class="name">Logistics</p>
+            </div>
+          </a>
+        </div>
+        <div class="list">
+          <p class="list-title">APPS & PAGES</p>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic calendar"></i>
+              <p class="name">Calendar</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic lock"></i>
+              <p class="name">Roles & Permissions</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic settings"></i>
+              <p class="name">Account Settings</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic copy"></i>
+              <p class="name">Dialog Examples</p>
+            </div>
+          </a>
+        </div>
+        <div class="list">
+          <p class="list-title">USER INTERFACE</p>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic typography"></i>
+              <p class="name">Typography</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic menu-2"></i>
+              <p class="name">Accordion</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic alert-report-problem"></i>
+              <p class="name">Alerts</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic checkbox"></i>
+              <p class="name">Cards</p>
+            </div>
+          </a>
+        </div>
+        <div class="list">
+          <p class="list-title">FORMS & TABLES</p>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic circle-dot"></i>
+              <p class="name">Radio</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic file-invoice"></i>
+              <p class="name">Form Layouts</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic table"></i>
+              <p class="name">Table</p>
+            </div>
+          </a>
+          <a href="javascript:void(0)" class="list-item">
+            <div class="list-name">
+              <i class="ic edit"></i>
+              <p class="name">Editor</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="../assets/scripts/jquery-3.7.1.min.js"></script>
+  <script src="../assets/scripts/chart.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/chart.js@3.0.0/dist/chart.min.js"></script> -->
+  <script src="../assets/scripts/chartjs-plugin-datalabels@2.0.0"></script>
+  <script>
+
+
+    /* ============== sidebar ============= */
+    //사이드토글
+    $("#sidebarToggle").on("click", function() {
+      $("#header").toggleClass("fixed");
+    });
+
+    //서브메뉴
+    $('.subOpen > .list-item').on('click', function(e) {
+      e.preventDefault();
+
+      var $parent = $(this).parent(); 
+      var $subMenu = $parent.children('.nav-sub'); 
+
+      $parent.toggleClass('opened');
+      $subMenu.stop().slideToggle(300);
+      // $parent.siblings('.subOpen').removeClass('opened').children('.nav-sub').slideUp(300);
+    });
+
+
+    /* ==================== search =============== */
+    //서치 포커트팝업 오픈
+    $('#topSearch').keypress(function(e){
+      if(e.keyCode && e.keyCode == 13){
+        $("body").addClass("no-scroll");
+        $('.pop-search').fadeIn();
+        $(".pop-search .input").focus();
+      }
+    })
+
+    //서치팝  esc 닫기
+    $(document).on('keydown', function(e) {
+      if(e.key == "Escape") {
+        $('.pop-search').fadeOut("fast")
+        $('body').removeClass("no-scroll");
+      }
+    });
+
+    //서치 팝업 포커스
+    $('.popClose').click(function(){
+      $('.pop-search').fadeOut("fast");
+      $('body').removeClass("no-scroll");
+    })
+    
+    /* =============== header 퀵 버튼 ================= */
+    const dropdownMap = {
+      ".langBtn": ".langList",
+      ".themeBtn": ".themeList", 
+      ".shortcutsBtn": ".shortcutsList",
+      ".notiBtn": ".notiList",
+      ".userBtn": ".userList"
+    };
+    
+    // 모든 리스트 선택자 생성
+    const allListsSelector = Object.values(dropdownMap).join(", ");
+    const $allLists = $(allListsSelector);
+    
+    // 각 버튼에 동일한 로직 적용
+    Object.entries(dropdownMap).forEach(([btnSelector, listSelector]) => {
+      $(btnSelector).on("click", function(e) {
+        e.stopPropagation();
+        
+        const $currentList = $(listSelector);
+        $allLists.not($currentList).slideUp(300);
+        $currentList.stop(true, true).slideToggle(300);
+      });
+    });
+  
+    // 나머지 이벤트들은 동일...
+    $(".langList .list-item, .themeList .list-item").on("click", function() {
+      $(this).addClass("active").siblings().removeClass("active");
+      $(this).closest($allLists.selector).slideUp(300);
+    });
+
+    $(document).on("click", ".notiList .closeBtn", function(e) {
+      e.stopPropagation();
+      $(this).parents('.noti-item').fadeOut(() => {
+        setTimeout(() => $(this).remove(), 700);
+      });
+    });
+    
+    $(document).on("click", function(e) {
+      if (!$(e.target).closest(".icons, .avatar").length) {
+        $allLists.slideUp(300);
+      }
+    });
+
+    /* ============ 리플 버튼 =============== */
+    var $ripple = $('.js-ripple');
+    $ripple.on('click.ui.ripple', function(e) {
+
+      var $this = $(this);
+      var $offset = $this.parent().offset();
+      var $circle = $this.find('.ripple__circle');
+
+      var x = e.pageX - $offset.left;
+      var y = e.pageY - $offset.top;
+
+      $circle.css({
+        top: y + 'px',
+        left: x + 'px'
+      });
+
+      $this.addClass('is-active');
+    });
+
+    $ripple.on('animationend webkitAnimationEnd oanimationend MSAnimationEnd', function(e) {
+      $(this).removeClass('is-active');
+    });
+
+    /* ================ form =============== */
+    //인풋, 셀렉트 유효성 체크
+      $('.input-block').each(function () {
+        const $block  = $(this);
+        const $field  = $block.find('input, select, textarea').first();
+        const $helper = $block.find('.helper').first();
+
+        function setHelper(state) {
+          if (!$helper.length) return;
+
+          const defTxt = $helper.data('default') ?? $helper.text();
+          const invTxt = $helper.data('invalid') ?? 'inavalid';
+          const valTxt = $helper.data('valid') ?? defTxt;
+
+          if (state === 'invalid') {
+            $helper.text(invTxt).show();
+          } else if (state === 'valid') {
+            // ✅ 성공 메시지를 보여주고 싶으면 show()
+            // ✅ 안 보여주고 싶으면 hide()
+            $helper.text(valTxt).hide();
+          } else {
+            // 초기/미터치 상태: 기본 helper 보여줄지 말지 선택
+            $helper.text(defTxt).show();
+          }
+        }
+
+        function sync() {
+          const val = ($field.val() ?? '').toString();
+          const hasValue = $.trim(val).length > 0;
+
+          const required = $field.prop('required');
+          const touched  = $block.hasClass('is-touched');
+
+          let isValid = true;
+
+          if ($field.is('input, textarea')) {
+            isValid = $field[0].checkValidity();
+
+            const pattern = $field.attr('pattern');
+            if (pattern && hasValue) isValid = isValid && new RegExp(pattern).test(val);
+          } else if ($field.is('select')) {
+            isValid = !required || hasValue;
+          }
+
+          const showInvalid = touched && required && !hasValue; // 다시 "선택하세요"로 돌아온 케이스
+
+          const invalid = (touched && hasValue && !isValid) || showInvalid;
+          const valid   = touched && hasValue && isValid;
+
+          $block
+            .toggleClass('has-value', hasValue)
+            .toggleClass('is-valid', valid)
+            .toggleClass('is-invalid', invalid);
+
+          if (invalid) setHelper('invalid');
+          else if (valid) setHelper('valid');
+          else setHelper('default');
+        }
+
+        // 사용자가 조작하면 touched 처리
+        $field.on('input change', function () {
+          $block.addClass('is-touched');
+          sync();
+        });
+
+        $field.on('blur', function () {
+          $block.addClass('is-touched');
+          sync();
+        });
+
+        sync();
+      });
+
+    /* ================== table checkbox ================= */
+    //테이블 전체체크
+    const checkInput = $('.widget-board tbody input')
+    $("#checkAll").click(function(){
+      if($(this).is(":checked")){
+        checkInput.prop('checked', true)
+      }else{
+        checkInput.prop('checked', false)
+      }
+    });
+
+    //테이블 체크
+    checkInput.click(function(){
+      const checkItem = $('.widget-board tbody input:checked').length;
+      const checkCount = $('.widget-board tbody input').length;
+      if(checkItem == checkCount){
+        $("#checkAll").prop('checked', true);
+      }else{
+        $("#checkAll").prop('checked', false);
+
+      }
+    })
+
+    /* ======================= contents ===================== */
+    //orders by countries 탭
+    $(".tabs").find('.tab-btn').click(function(){
+      var t = $(this).attr('id');
+        $(this).addClass('active')
+        $(this).siblings().removeClass('active')
+        $('.account').hide();
+        $('#'+ t + '-con').fadeIn('slow');
+    })
+
+
+    //delete btn
+    $("#deleteAccount").on("click", function(){
+      if($(this).prop("checked")){
+        $("#delBtn").prop("disabled", false)
+      }else{
+        $("#delBtn").prop("disabled", true)
+      }
+    })
+  </script>
+</body>
+</html>

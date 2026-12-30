@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/guide.css" />
+    <title>DESIGN GUIDE</title>
+  </head>
+
+  <style>
+    .input_outline,
+    .input_filled,
+    .input_basic {
+      width: 300px;
+    }
+  </style>
+  <body>
+    <main id="guide_main">
+      <!-- menu -->
+      <nav id="guide_nav">
+        <h1>design guide</h1>
+
+        <div class="nav_menu">
+          <a href="guide.html">typography</a>
+          <a href="guide_color.html">color</a>
+          <a href="guide_icon.html">icon</a>
+          <a href="guide_form.html" class="active">form</a>
+          <a href="guide_button.html">button</a>
+          <a href="guide_popup.html">popup</a>
+          <a href="guide_component.html">component</a>
+        </div>
+      </nav>
+
+      <!-- contents -->
+      <section class="container">
+        <div class="contents">
+          <h2>form</h2>
+
+          <div class="guide_info">
+            <p class="txt">- 사이즈 기본은 m = size_s / size_m</p>
+            <p class="txt">- 색상 color_pr / color_gr / color_warning / color_error / color_info / color_success</p>
+          </div>
+
+          <!-- text input -->
+          <div class="guide_block">
+            <h3>text input</h3>
+            <!-- default -->
+            <div class="guide_data">
+              <p class="title">default</p>
+                <div class="data flex" style="gap: 1rem; flex-wrap: wrap; align-items: flex-end">
+                  <div class="input_outline">
+                    <div class="inner">
+                      <input type="text" placeholder="input placeholder" id="username" value="" required >
+                      <label for="username" class="input_label">label</label>
+                    </div>
+                    <p class="input_txt">help txt here</p>
+                  </div>
+                  <div class="input_filled">
+                    <div class="inner">
+                      <input type="password"  placeholder="input placeholder" id="password" required >
+                      <label for="password" class="input_label">label</label>
+                    </div>
+                    <p class="input_txt">help txt here</p>
+                  </div>
+                  <div class="input_basic">
+                    <div class="inner">
+                      <input type="password" placeholder="input placeholder" id='password_confirm' value="" required >
+                      <label for="password_confirm" class="input_label">label</label>
+                    </div>
+                    <p class="input_txt">help txt here</p>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script>
+      // input text
+      const inputVal = $(".input_outline input, .input_filled input, .input_basic input");
+
+      inputVal.focusin(function (){
+        const inputTxt =  $(this).parents().siblings('.input_txt');
+        inputTxt.css('display','block');
+      })
+
+      inputVal.focusout(function (){
+        const inputTxt =  $(this).parents().siblings('.input_txt');
+        inputTxt.css('display','none');
+
+        if($(this)[0].validity.valid){
+          inputTxt.css('color','#28c76f').css('display','block')
+        }else{
+          inputTxt.css('color','#ff4c51').css('display','block')
+        }
+      })
+
+      /* 패스워드 */
+      $(".input_icon_pass").click(function () {
+        $(this).toggleClass("inputPass");
+        var input = $($(this).attr("toggle"));
+        if (input.attr("type") == "password") {
+          input.attr("type", "text");
+        } else {
+          input.attr("type", "password");
+        }
+      });
+
+      $(document).ready(function () {
+        $(".input_icon_pass").on("click", function () {
+          $(this).toggleClass("input_icon_passOn");
+        });
+      });
+
+      /* 넘버인풋 맥스 */
+      function maxLengthChk(object) {
+        if (object.value.length > object.maxLength) {
+          object.value = object.value.slice(0, object.maxLength);
+        }
+      }
+
+      //range
+      const allRanges = document.querySelectorAll(".input_slider");
+      allRanges.forEach(wrap => {
+        const range = wrap.querySelector("input[type=range]");
+        const bubble = wrap.querySelector(".range_txt");
+
+        range.addEventListener("input", () => {
+          setBubble(range, bubble);
+        });
+        setBubble(range, bubble);
+      });
+
+      function setBubble(range, bubble) {
+        const val = range.value;
+        const min = range.min ? range.min : 0;
+        const max = range.max ? range.max : 100;
+        const newVal = Number(((val - min) * 100) / (max - min));
+        bubble.innerHTML = val;
+
+        // Sorta magic numbers based on size of the native UI thumb
+        bubble.style.left = `calc(${newVal}% + (${8 - newVal * 0.15}px))`;
+      }
+
+      
+      /* 셀렉트 */
+      // const label = document.querySelectorAll(".selectBtn");
+      // label.forEach(function (lb) {
+      //   lb.addEventListener("click", (e) => {
+      //     let optionList = lb.nextElementSibling;
+      //     let optionItems = optionList.querySelectorAll(".optionItem");
+      //     clickLabel(lb, optionItems);
+      //   });
+      // });
+      // const clickLabel = (lb, optionItems) => {
+      //   if (lb.parentNode.classList.contains("active")) {
+      //     lb.parentNode.classList.remove("active");
+      //     optionItems.forEach((opt) => {
+      //       opt.removeEventListener("click", () => {
+      //         handleSelect(lb, opt);
+      //       });
+      //     });
+      //   } else {
+      //     lb.parentNode.classList.add("active");
+      //     optionItems.forEach((opt) => {
+      //       opt.addEventListener("click", () => {
+      //         handleSelect(lb, opt);
+      //       });
+      //     });
+      //   }
+
+      // };
+      // const handleSelect = (label, item) => {
+      //   label.innerHTML = item.textContent;
+      //   label.parentNode.classList.remove("active");
+      //   label.classList.add("optSlt");
+      // };
+
+      // window.addEventListener("click", function (e) {
+      //   if (e.target.closest(".select_block, .option_block") === null) {
+      //     closeAllDropdowns();
+      //   }
+      // });
+
+      // function closeAllDropdowns() {
+      //   const selectedAll = document.querySelectorAll("*");
+      //   selectedAll.forEach((selected) => {
+      //     handleDropdown(selected, false);
+      //   });
+      // }
+
+      // function handleDropdown(dropdown, open) {
+      //   if (open) {
+      //     dropdown.classList.add("active");
+      //   } else {
+      //     dropdown.classList.remove("active");
+      //   }
+      // }
+
+    </script>
+  </body>
+</html>

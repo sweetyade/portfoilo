@@ -1,0 +1,177 @@
+@use "../abstracts/" as abs;
+/***************************************************************
+    pages - account
+***************************************************************/
+
+.account {
+  display: grid;
+  gap: var(--gap-6);
+
+  &-con {
+    background-color: var(--bg-paper);
+    padding: var(--padding-6);
+    border-radius: var(--border-radius-m);
+    box-shadow: var(--shadow-m);
+    display: grid;
+    gap: var(--gap-6);
+
+    .btn {
+      width: fit-content;
+    }
+
+    .f-h5 {
+      display: grid;
+      gap: var(--gap-4);
+
+      .subtxt {
+        color: var(--text-secondary);
+        @include abs.body1;
+      }
+    }
+  }
+
+  &-main {
+    .account-avatar {
+      gap: var(--gap-6);
+      @include abs.flex;
+
+      .thumb {
+        width: 100px;
+        height: 100px;
+        border-radius: var(--border-radius-m);
+        overflow: hidden;
+      }
+
+      .avatar-upload {
+        .btn-list {
+          padding-bottom: var(--padding-4);
+        }
+      }
+    }
+  }
+
+  &-form {
+    display: grid;
+    gap: var(--gap-6);
+  }
+
+  &-api {
+    background-image: url("/assets/images/sub/widget-woman.svg");
+    background-repeat: no-repeat;
+    background-size: 196px;
+    background-position: calc(100% - 196px) bottom;
+    .account-form {
+      width: 542px;
+
+      .btn {
+        width: 100%;
+      }
+    }
+  }
+
+  &-key-list {
+    .key-list {
+      gap: var(--gap-6);
+      display: grid;
+
+      li {
+        background-color: var(--action-hover);
+        border-radius: var(--border-radius-m);
+        display: grid;
+        gap: var(--gap-2);
+        padding: var(--padding-4);
+
+        .name {
+          gap: var(--gap-3);
+          @include abs.h5;
+          @include abs.flex;
+        }
+
+        .hashcode {
+          gap: var(--gap-3);
+          color: var(--text-secondary);
+          @include abs.body1;
+          @include abs.flex;
+
+          .ic {
+            width: 20px;
+            background-color: var(--text-secondary);
+          }
+        }
+
+        .date {
+          color: var(--text-disabled);
+          @include abs.body1;
+        }
+      }
+    }
+  }
+
+  .current-plan {
+    gap: var(--gap-6);
+    @include abs.flextopbtw;
+
+    .list_1_5 {
+      width: 100%;
+    }
+  }
+
+  .payment-methods {
+    gap: var(--gap-6);
+    @include abs.flextopbtw;
+
+    & > div {
+      width: 100%;
+    }
+
+    .card-item {
+      background-color: var(--action-hover);
+      border-radius: var(--border-radius-m);
+      padding: var(--padding-6);
+      @include abs.flextopbtw;
+
+      .item-left {
+        display: grid;
+        gap: var(--gap-2);
+
+        .name {
+          gap: var(--gap-4);
+          @include abs.flex;
+          @include abs.body1;
+        }
+
+        .icon {
+          height: 25px;
+          width: 80px;
+
+          .ic {
+            height: 100%;
+            background-color: transparent;
+            background-size: contain;
+            background-position: left center;
+          }
+        }
+
+        .num {
+          color: var(--text-secondary);
+          @include abs.body1;
+        }
+      }
+
+      .item-right {
+        display: grid;
+        gap: var(--gap-4);
+
+        .exp {
+          color: var(--text-secondary);
+          text-align: right;
+          @include abs.body2;
+        }
+
+        .btn-list {
+          justify-content: flex-end;
+        }
+      }
+    }
+  }
+}
